@@ -1,0 +1,30 @@
+{
+  "name": "docgen",
+  "version": "0.1.0",
+  "description": "Motor de geração de documentos .docx a partir de templates com tags {variavel} (docxtemplater).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "docxtemplater": "^3.68.7",
+    "pizzip": "^3.2.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5",
+    "vitest": "^4.1.8"
+  },
+  "license": "MIT"
+}
